@@ -1,6 +1,6 @@
 These are just some notes on additional undocumented steps that I need to take to use Pyxelpackager on each platform.  My main development platform is xubuntu 18.04.4, but each binary has to be compiled on their own platform.
 
-## Linux (xubuntu 18.04.4 LTS):
+## Linux (xubuntu 18.04.4 LTS)
 
 When running pyxelpackager on the game, 
 
@@ -27,4 +27,15 @@ Create an include directory in the virtualenv if none exists and copy in the /us
 ```
 mkdir ~/.virtualenvs/dungeon-dos/include/
 cp -r /usr/include/python3.7m/ ~/.virtualenvs/dungeon-dos/include/
+```
+
+## MacOS Catalina
+
+When running pyxelpackager, I had to use a development version of Pyinstaller. This may be fixed in the future, but the version I'm running in my python virtualenv is `PyInstaller==4.0.dev0+3e6f7dc709`.
+
+### Solution
+
+```
+pip uninstall pyinstaller
+pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 ```
