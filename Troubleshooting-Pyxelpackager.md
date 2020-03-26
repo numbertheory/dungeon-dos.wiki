@@ -45,6 +45,8 @@ pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 Windows was pretty easy to build for, however, there is one additional package to install. I'm not including this in
 the requirements, since it is specific for building on one platform only and not used by others.
 
+### Solution
+
 ```
 pip install pywin32
 ```
