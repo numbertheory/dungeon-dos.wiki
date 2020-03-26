@@ -7,9 +7,11 @@ When running pyxelpackager on the game,
 ```                      
 $ pyxelpackager game.py                         
 pyinstaller [pyinstaller options redacted]
-Unable to find "~/.virtualenvs/dungeon-dos/include/python3.7m/pyconfig.h" when adding binary and data files.
+Unable to find "~/.virtualenvs/dungeon-dos/include/python3.7m/pyconfig.h" when 
+adding binary and data files.
 This would mean your Python installation doesn't come with proper library files.
-This usually happens by missing development package, or unsuitable build parameters of Python installation.
+This usually happens by missing development package, or unsuitable build parameters
+of Python installation.
 * On Debian/Ubuntu, you would need to install Python development packages
   * apt-get install python3-dev
   * apt-get install python-dev
