@@ -39,3 +39,12 @@ When running pyxelpackager, I had to use a development version of Pyinstaller. T
 pip uninstall pyinstaller
 pip install https://github.com/pyinstaller/pyinstaller/archive/develop.zip
 ```
+
+## Windows 10 Pro (1903)
+
+Windows was pretty easy to build for, however, there is one additional package to install. I'm not including this in
+the requirements, since it is specific for building on one platform only and not used by others.
+
+```
+pip install pywin32
+```
